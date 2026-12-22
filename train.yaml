@@ -1,0 +1,12 @@
+# ReCal's settings, except for imgsz
+model: yolo26m.pt
+data: data/crop_weed.yaml
+imgsz: 1280
+batch: 16
+epochs: 200
+patience: 0
+# What optimizer=auto gave ReCal. With this many photos, auto would switch to another optimizer.
+optimizer: AdamW
+lr0: 0.001667
+momentum: 0.9
+warmup_bias_lr: 0.0

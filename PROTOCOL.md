@@ -2,34 +2,29 @@
 
 December 22, 2026
 
-A weeding robot fires when its detector is confident enough that a plant is a weed. That threshold is usually set by pooling the crops from past fields. We'll test whether pooling keeps this promise: in at least 90% of new fields, at most 5% of the crops get hit. We'll also test whether a per-field rule keeps it, and how many weeds that costs.
+A weeding robot fires when its detector is confident enough that a plant is a weed. We want at most 5% of the crops hit in at least 90% of new fields. Trials have called losses of 4% to 5.5% acceptable ([Visentin 2023](https://doi.org/10.1016/j.compag.2023.108270), [Gerhards 2024](https://doi.org/10.1111/wre.12603), [Kimmel 2025](https://doi.org/10.17221/335/2025-PSE)).
 
-## Already done
+We'll compare two ways to set the threshold:
 
-A pilot ran a simple classifier on the calibration and test fields. Pooling put 28% of new fields over 5%, against 9% for the per-field rule, but weeds hit dropped from 57% to 34%. No detector has been trained, and this split hasn't been scored.
+- Pooled (the usual way): 5% of all past crops score above it.
+- Per-field: 90% of past fields lose at most 5% ([Angelopoulos 2022](https://doi.org/10.48550/arXiv.2208.02814), [Duchi 2024](https://doi.org/10.48550/arXiv.2403.16336)).
 
 ## Setup
 
-[CropAndWeed](https://doi.org/10.1109/WACV56688.2023.00372) has 264 commercial fields, each visited once. The 136 with at least 20 labeled crops are split at random, 54 for calibration and 82 for testing. Everything else is for training.
+- Data: [CropAndWeed](https://doi.org/10.1109/WACV56688.2023.00372). Only fields with at least 20 labeled crops are scored.
+- Split: fields with nearby numbers look alike, so blocks of 20 numbers stay together. We train on the experimental field and 8 random blocks, then score the other 100 fields, each block with the threshold set on the rest.
+- Detector: YOLO26m with [ReCal](https://doi.org/10.5281/zenodo.23660902)'s settings and 1,280-pixel input. Seed 0 is the main result; 1 and 2 are repeats.
 
-The detector is YOLO26m with [ReCal](https://doi.org/10.5281/zenodo.23660902)'s settings, except for 1,280-pixel input. We train it with seeds 0, 1 and 2, and seed 0 is the main result. Nothing is tuned on the 136 fields.
+## Results
 
-Each weed detection is a shot at its center. It counts for the labeled plant whose box it lands in, or the best match if there are several.
+A rule fails if the 95% interval for its share of fields over 5% is entirely above 10% (blocks redrawn 1,000 times).
 
-- Pooled: 5% of all calibration crops score above the threshold.
-- Per-field ([Duchi 2024](https://doi.org/10.48550/arXiv.2403.16336)): find that threshold in each calibration field, then use the fifth highest of the 54.
+The per-field rule should land near 10% by design, so we'll also try both on fields that differ: sun after diffuse light, high field numbers after low, and each main crop after the others.
 
-## What we'll report
+We'll also report weeds hit, the worst tenth of fields, the other checks in `score.py`, and pooling on ReCal's [public predictions](https://doi.org/10.5281/zenodo.23654669) (YOLO26m, seed 0). Anything else is exploratory.
 
-Pooling breaks the promise if 16 or more of the 82 test fields go over 5%. A rule that just keeps the promise would reach 16 in 4% of random splits.
+## So far
 
-We'll also report these, whatever they show:
+In a pilot with a simple classifier on the same fields, pooling put 27% of fields over 5% and the per-field rule 10%, but weeds hit fell from 64% to 40%. The detector has only had short test runs, and this split hasn't been scored.
 
-- how many weeds the per-field rule gives up, with the range over 1,000 new splits
-- a 2% limit, and a 5% cap on the average field
-- calibrating in diffuse light and testing in sun
-- keeping neighboring fields on the same side of the split
-- counting every shot in a crop's box, even one at a weed underneath
-- pooling on ReCal's [public predictions](https://doi.org/10.5281/zenodo.23654669)
-
-Changes will be dated here, and anything extra will be called exploratory.
+It replaces the first split, which had 15 pumpkins to learn from and many scored fields next to training ones.

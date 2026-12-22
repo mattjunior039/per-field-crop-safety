@@ -1,137 +1,265 @@
-field,role,crops,weeds,lighting
-ave-0037,test,24,70,sunny
-ave-0040,test,39,13,sunny
-ave-0042,calibrate,25,36,sunny
-ave-0045,test,33,94,sunny
-ave-0048,calibrate,135,238,sunny
-ave-0051,test,21,50,sunny
-ave-0053,calibrate,37,87,sunny
-ave-0057,test,49,801,sunny
-ave-0058,test,36,42,sunny
-ave-0065,calibrate,30,23,sunny
-ave-0067,test,38,4,sunny
-ave-0069,test,22,18,sunny
-ave-0072,calibrate,55,16,sunny
-ave-0075,test,20,2,sunny
-ave-0076,test,23,100,sunny
-ave-0079,test,23,84,sunny
-ave-0083,calibrate,32,10,sunny
-ave-0109,test,44,92,diffuse
-ave-0110,calibrate,113,17,sunny
-ave-0111,calibrate,41,6,sunny
-ave-0112,calibrate,45,362,sunny
-ave-0117,test,40,4,sunny
-ave-0118,test,92,79,sunny
-ave-0125,test,21,13,diffuse
-ave-0126,test,21,23,diffuse
-ave-0127,test,44,45,diffuse
-ave-0130,calibrate,34,37,diffuse
-ave-0131,calibrate,107,8,diffuse
-ave-0139,test,38,0,diffuse
-ave-0140,test,31,0,diffuse
-ave-0149,calibrate,27,14,sunny
-ave-0153,test,36,9,sunny
-ave-0154,calibrate,31,14,sunny
-ave-0156,calibrate,22,0,sunny
-ave-0181,test,103,553,sunny
-ave-0189,calibrate,91,86,sunny
-ave-0190,test,67,5,sunny
-ave-0193,calibrate,31,0,sunny
-ave-0197,test,22,10,sunny
-ave-0199,test,84,9,sunny
-ave-0202,calibrate,58,69,sunny
-ave-0203,test,22,120,sunny
-ave-0204,calibrate,30,105,sunny
-ave-0206,calibrate,28,2,sunny
-ave-0207,calibrate,51,0,sunny
-ave-0208,test,37,2,sunny
-ave-0210,calibrate,38,3,sunny
-ave-0215,calibrate,92,86,sunny
-ave-0221,test,24,0,diffuse
-ave-0225,test,40,83,diffuse
-ave-0230,calibrate,25,12,sunny
-ave-0231,test,55,739,diffuse
-ave-0234,test,74,53,diffuse
-ave-0237,test,28,8,sunny
-ave-0241,test,31,131,diffuse
-ave-0246,test,36,459,sunny
-ave-0247,test,32,57,sunny
-ave-0248,calibrate,67,75,diffuse
-ave-0249,calibrate,100,16,diffuse
-ave-0250,calibrate,107,26,diffuse
-ave-0252,test,74,19,diffuse
-ave-0255,test,66,26,diffuse
-ave-0256,test,21,1,diffuse
-ave-0258,calibrate,78,288,diffuse
-ave-0259,test,87,15,diffuse
-ave-0262,test,88,769,diffuse
-ave-0264,calibrate,184,312,diffuse
-ave-0265,calibrate,112,12,diffuse
-ave-0267,test,72,42,diffuse
-ave-0268,test,33,166,diffuse
-ave-0269,calibrate,112,336,diffuse
-ave-0270,calibrate,49,1028,sunny
-ave-0272,test,77,18,sunny
-ave-0278,test,79,328,diffuse
-ave-0279,test,51,167,diffuse
-ave-0284,calibrate,104,25,diffuse
-ave-0288,calibrate,82,78,diffuse
-ave-0290,test,52,2,diffuse
-ave-0296,test,58,41,sunny
-ave-0301,calibrate,24,55,sunny
-ave-0312,test,20,4,sunny
-ave-0315,calibrate,81,48,sunny
-ave-0319,test,111,53,sunny
-ave-0322,test,33,8,sunny
-ave-0323,test,22,2,sunny
-ave-0325,test,49,803,sunny
-ave-0336,test,83,0,sunny
-ave-0341,test,69,9,sunny
-ave-0342,test,73,20,sunny
-ave-0345,test,24,13,sunny
-ave-0346,calibrate,162,146,sunny
-ave-0355,test,83,907,sunny
-ave-0358,test,398,243,sunny
-ave-0361,calibrate,128,63,sunny
-ave-0362,test,310,67,sunny
-ave-0364,calibrate,233,558,sunny
-ave-0365,test,22,62,sunny
-ave-0367,calibrate,31,48,sunny
-ave-0375,test,41,17,sunny
-ave-0405,test,51,47,diffuse
-ave-0422,test,39,0,sunny
-ave-0432,test,78,4,sunny
-ave-0464,calibrate,238,5,sunny
-ave-0465,calibrate,20,33,sunny
-ave-0466,test,112,33,diffuse
-ave-0479,test,187,26,diffuse
-ave-0499,calibrate,23,22,diffuse
-ave-0501,test,479,5,sunny
-ave-0502,calibrate,27,3,sunny
-ave-0503,test,127,3,sunny
-ave-0506,test,131,11,sunny
-ave-0507,calibrate,79,0,diffuse
-ave-0511,test,483,1,sunny
-ave-0512,test,496,3,sunny
-ave-0514,test,99,72,sunny
-ave-0516,calibrate,236,10,sunny
-ave-0519,test,216,32,sunny
-ave-0523,test,240,4,sunny
-ave-0525,calibrate,221,3,sunny
-ave-0526,test,534,9,sunny
-ave-0527,test,462,11,sunny
-ave-0540,test,217,585,sunny
-ave-0542,test,48,23,sunny
-ave-0543,calibrate,477,0,sunny
-ave-0544,calibrate,52,22,sunny
-ave-0546,calibrate,85,11,sunny
-ave-0553,test,33,0,sunny
-ave-0554,calibrate,77,35,sunny
-ave-0571,calibrate,263,6,sunny
-ave-0586,test,50,209,sunny
-ave-0588,calibrate,48,50,sunny
-ave-0592,calibrate,48,28,sunny
-ave-0593,calibrate,38,37,sunny
-ave-0596,test,270,59,sunny
-ave-0605,test,26,1,sunny
-ave-0606,test,36,15,sunny
+field,role,crop,crops,weeds,lighting
+ave-0000,unused,,0,1,sunny
+ave-0007,unused,sunflower,9,55,sunny
+ave-0032,unused,sugar beet,2,0,sunny
+ave-0035,unused,,0,42,sunny
+ave-0037,score,sugar beet,24,70,sunny
+ave-0040,score,maize,39,13,sunny
+ave-0041,unused,maize,16,16,sunny
+ave-0042,score,sugar beet,25,36,sunny
+ave-0045,score,bean,33,94,sunny
+ave-0047,unused,,0,132,sunny
+ave-0048,score,bean,135,238,sunny
+ave-0049,unused,,0,3,sunny
+ave-0050,unused,,0,43,sunny
+ave-0051,score,sunflower,21,50,sunny
+ave-0053,score,sunflower,37,87,sunny
+ave-0057,score,maize,49,801,sunny
+ave-0058,score,maize,36,42,sunny
+ave-0059,unused,maize,5,15,sunny
+ave-0062,train,,0,4,sunny
+ave-0063,train,maize,4,277,sunny
+ave-0065,train,sugar beet,30,23,sunny
+ave-0067,train,potato,38,4,sunny
+ave-0068,train,pea,18,27,sunny
+ave-0069,train,maize,22,18,sunny
+ave-0072,train,maize,55,16,sunny
+ave-0075,train,maize,20,2,sunny
+ave-0076,train,maize,23,100,sunny
+ave-0077,train,maize,6,13,sunny
+ave-0078,train,,0,7,sunny
+ave-0079,train,maize,23,84,sunny
+ave-0080,unused,maize,16,8,sunny
+ave-0081,unused,bean,13,41,sunny
+ave-0082,unused,potato,2,80,sunny
+ave-0083,score,sugar beet,32,10,sunny
+ave-0084,unused,sugar beet,14,29,sunny
+ave-0088,unused,sugar beet,2,1,diffuse
+ave-0092,unused,sugar beet,4,0,diffuse
+ave-0097,unused,potato,3,0,diffuse
+ave-0098,unused,maize,2,4,diffuse
+ave-0100,unused,potato,4,0,diffuse
+ave-0103,unused,potato,4,7,diffuse
+ave-0104,unused,,0,67,diffuse
+ave-0105,unused,maize,4,17,diffuse
+ave-0108,unused,maize,1,49,sunny
+ave-0109,score,maize,44,92,diffuse
+ave-0110,score,sunflower,113,17,sunny
+ave-0111,score,sunflower,41,6,sunny
+ave-0112,score,maize,45,362,sunny
+ave-0117,score,sunflower,40,4,sunny
+ave-0118,score,sunflower,92,79,sunny
+ave-0122,unused,maize,10,48,sunny
+ave-0123,unused,maize,11,73,sunny
+ave-0125,score,sunflower,21,13,diffuse
+ave-0126,score,maize,21,23,diffuse
+ave-0127,score,maize,44,45,diffuse
+ave-0128,unused,,0,22,diffuse
+ave-0130,score,maize,34,37,diffuse
+ave-0131,score,bean,107,8,diffuse
+ave-0132,unused,maize,5,21,diffuse
+ave-0134,unused,maize,14,76,diffuse
+ave-0136,unused,maize,17,21,diffuse
+ave-0138,unused,maize,14,155,diffuse
+ave-0139,score,maize,38,0,diffuse
+ave-0140,score,sunflower,31,0,diffuse
+ave-0141,unused,maize,17,7,diffuse
+ave-0144,unused,potato,6,52,diffuse
+ave-0146,unused,maize,15,501,sunny
+ave-0147,unused,maize,7,91,sunny
+ave-0148,unused,maize,14,230,sunny
+ave-0149,score,maize,27,14,sunny
+ave-0150,unused,maize,11,3,sunny
+ave-0151,unused,maize,17,1,sunny
+ave-0152,unused,maize,9,4,sunny
+ave-0153,score,sunflower,36,9,sunny
+ave-0154,score,maize,31,14,sunny
+ave-0156,score,maize,22,0,sunny
+ave-0157,unused,pumpkin,15,49,sunny
+ave-0158,unused,bean,2,0,sunny
+ave-0159,unused,maize,10,26,sunny
+ave-0161,train,maize,12,8,sunny
+ave-0168,train,,0,67,sunny
+ave-0169,train,,0,3,sunny
+ave-0176,train,,0,53,sunny
+ave-0178,train,,0,13,sunny
+ave-0179,train,,0,32,sunny
+ave-0181,train,bean,103,553,sunny
+ave-0184,train,,0,11,sunny
+ave-0186,train,,0,208,sunny
+ave-0189,train,maize,91,86,sunny
+ave-0190,train,maize,67,5,sunny
+ave-0192,train,potato,9,17,sunny
+ave-0193,train,maize,31,0,sunny
+ave-0195,train,,0,27,sunny
+ave-0196,train,,0,83,sunny
+ave-0197,train,maize,22,10,sunny
+ave-0199,train,sugar beet,84,9,sunny
+ave-0201,unused,bean,9,18,sunny
+ave-0202,score,sugar beet,58,69,sunny
+ave-0203,score,sugar beet,22,120,sunny
+ave-0204,score,sugar beet,30,105,sunny
+ave-0206,score,maize,28,2,sunny
+ave-0207,score,maize,51,0,sunny
+ave-0208,score,maize,37,2,sunny
+ave-0210,score,maize,38,3,sunny
+ave-0212,unused,,0,0,sunny
+ave-0213,unused,maize,2,0,sunny
+ave-0215,score,maize,92,86,sunny
+ave-0217,unused,,0,0,sunny
+ave-0219,unused,sunflower,13,6,sunny
+ave-0221,train,sunflower,24,0,diffuse
+ave-0223,train,,0,0,sunny
+ave-0225,train,sugar beet,40,83,diffuse
+ave-0228,train,sunflower,6,182,sunny
+ave-0230,train,sunflower,25,12,sunny
+ave-0231,train,maize,55,739,diffuse
+ave-0234,train,sunflower,74,53,diffuse
+ave-0237,train,maize,28,8,sunny
+ave-0238,train,,0,0,sunny
+ave-0241,score,maize,31,131,diffuse
+ave-0245,unused,,0,5,diffuse
+ave-0246,score,sunflower,36,459,sunny
+ave-0247,score,sunflower,32,57,sunny
+ave-0248,score,maize,67,75,diffuse
+ave-0249,score,maize,100,16,diffuse
+ave-0250,score,maize,107,26,diffuse
+ave-0252,score,potato,74,19,diffuse
+ave-0255,score,maize,66,26,diffuse
+ave-0256,score,pumpkin,21,1,diffuse
+ave-0258,score,maize,78,288,diffuse
+ave-0259,score,maize,87,15,diffuse
+ave-0262,score,maize,88,769,diffuse
+ave-0264,score,sunflower,184,312,diffuse
+ave-0265,score,maize,112,12,diffuse
+ave-0267,score,maize,72,42,diffuse
+ave-0268,score,maize,33,166,diffuse
+ave-0269,score,maize,112,336,diffuse
+ave-0270,score,maize,49,1028,sunny
+ave-0271,unused,sunflower,2,13,sunny
+ave-0272,score,maize,77,18,sunny
+ave-0278,score,maize,79,328,diffuse
+ave-0279,score,maize,51,167,diffuse
+ave-0283,train,,0,1,diffuse
+ave-0284,train,sunflower,104,25,diffuse
+ave-0288,train,sunflower,82,78,diffuse
+ave-0289,train,,0,72,diffuse
+ave-0290,train,maize,52,2,diffuse
+ave-0291,train,,0,1,diffuse
+ave-0292,train,,0,6,diffuse
+ave-0293,train,,0,5,diffuse
+ave-0294,train,,0,14,diffuse
+ave-0295,train,,0,55,diffuse
+ave-0296,train,sunflower,58,41,sunny
+ave-0297,train,,0,0,sunny
+ave-0298,train,,0,4,sunny
+ave-0299,train,,0,0,sunny
+ave-0300,unused,,0,63,sunny
+ave-0301,score,sugar beet,24,55,sunny
+ave-0302,unused,,0,88,sunny
+ave-0303,unused,,0,4,sunny
+ave-0304,unused,,0,30,sunny
+ave-0305,unused,,0,0,sunny
+ave-0306,unused,,0,0,sunny
+ave-0307,unused,,0,5,sunny
+ave-0308,unused,sunflower,11,18,sunny
+ave-0309,unused,,0,6,sunny
+ave-0310,unused,,0,1,sunny
+ave-0311,unused,,0,0,sunny
+ave-0312,score,sugar beet,20,4,sunny
+ave-0313,unused,,0,32,sunny
+ave-0314,unused,,0,5,sunny
+ave-0315,score,sugar beet,81,48,sunny
+ave-0316,unused,,0,0,sunny
+ave-0317,unused,,0,309,sunny
+ave-0318,unused,,0,3,sunny
+ave-0319,score,sugar beet,111,53,sunny
+ave-0320,unused,,0,0,sunny
+ave-0321,unused,,0,0,sunny
+ave-0322,score,sugar beet,33,8,sunny
+ave-0323,score,sugar beet,22,2,sunny
+ave-0324,unused,,0,871,sunny
+ave-0325,score,maize,49,803,sunny
+ave-0326,unused,,0,20,diffuse
+ave-0327,unused,,0,130,diffuse
+ave-0328,unused,,0,0,sunny
+ave-0329,unused,,0,0,sunny
+ave-0331,unused,,0,0,sunny
+ave-0332,unused,,0,23,sunny
+ave-0333,unused,,0,1,sunny
+ave-0334,unused,,0,2,sunny
+ave-0336,score,maize,83,0,sunny
+ave-0337,unused,,0,180,sunny
+ave-0338,unused,,0,3,sunny
+ave-0339,unused,,0,25,sunny
+ave-0340,unused,,0,61,sunny
+ave-0341,score,maize,69,9,sunny
+ave-0342,score,soy,73,20,sunny
+ave-0343,unused,,0,1,sunny
+ave-0344,unused,,0,0,sunny
+ave-0345,score,maize,24,13,sunny
+ave-0346,score,sunflower,162,146,sunny
+ave-0348,unused,,0,4,sunny
+ave-0349,unused,,0,5,sunny
+ave-0350,unused,sunflower,6,64,sunny
+ave-0351,unused,sunflower,17,4,sunny
+ave-0353,unused,,0,2,sunny
+ave-0354,unused,,0,4,sunny
+ave-0355,score,sugar beet,83,907,sunny
+ave-0356,unused,,0,191,sunny
+ave-0357,unused,,0,1,sunny
+ave-0358,score,sugar beet,398,243,sunny
+ave-0359,unused,,0,3,sunny
+ave-0361,score,maize,128,63,sunny
+ave-0362,score,sugar beet,310,67,sunny
+ave-0364,score,sugar beet,233,558,sunny
+ave-0365,score,sugar beet,22,62,sunny
+ave-0367,score,soy,31,48,sunny
+ave-0375,score,soy,41,17,sunny
+ave-0391,unused,soy,2,0,diffuse
+ave-0405,score,potato,51,47,diffuse
+ave-0422,score,soy,39,0,sunny
+ave-0431,unused,potato,8,10,sunny
+ave-0432,score,potato,78,4,sunny
+ave-0463,train,sugar beet,10,14,diffuse
+ave-0464,train,sugar beet,238,5,sunny
+ave-0465,train,sugar beet,20,33,sunny
+ave-0466,train,sugar beet,112,33,diffuse
+ave-0479,train,sugar beet,187,26,diffuse
+ave-0480,unused,sugar beet,5,7,diffuse
+ave-0481,unused,sugar beet,8,1,sunny
+ave-0486,unused,sugar beet,15,1,diffuse
+ave-0487,unused,sugar beet,13,11,diffuse
+ave-0499,score,pumpkin,23,22,diffuse
+ave-0501,score,soy,479,5,sunny
+ave-0502,score,pumpkin,27,3,sunny
+ave-0503,score,sugar beet,127,3,sunny
+ave-0506,score,sugar beet,131,11,sunny
+ave-0507,score,potato,79,0,diffuse
+ave-0511,score,soy,483,1,sunny
+ave-0512,score,soy,496,3,sunny
+ave-0514,score,soy,99,72,sunny
+ave-0516,score,sugar beet,236,10,sunny
+ave-0519,score,sugar beet,216,32,sunny
+ave-0522,train,sugar beet,8,20,sunny
+ave-0523,train,sugar beet,240,4,sunny
+ave-0525,train,sugar beet,221,3,sunny
+ave-0526,train,soy,534,9,sunny
+ave-0527,train,soy,462,11,sunny
+ave-0539,train,potato,7,50,sunny
+ave-0540,score,pumpkin,217,585,sunny
+ave-0542,score,pumpkin,48,23,sunny
+ave-0543,score,soy,477,0,sunny
+ave-0544,score,pumpkin,52,22,sunny
+ave-0546,score,sugar beet,85,11,sunny
+ave-0551,unused,potato,5,0,sunny
+ave-0553,score,sugar beet,33,0,sunny
+ave-0554,score,pumpkin,77,35,sunny
+ave-0571,score,sugar beet,263,6,sunny
+ave-0586,train,pumpkin,50,209,sunny
+ave-0588,train,pumpkin,48,50,sunny
+ave-0592,train,soy,48,28,sunny
+ave-0593,train,pumpkin,38,37,sunny
+ave-0596,train,soy,270,59,sunny
+ave-0605,score,sugar beet,26,1,sunny
+ave-0606,score,sugar beet,36,15,sunny
