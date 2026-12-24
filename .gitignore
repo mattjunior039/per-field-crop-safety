@@ -1,4 +1,5 @@
 data/
+detections/
 runs/
 *.pt
 __pycache__/

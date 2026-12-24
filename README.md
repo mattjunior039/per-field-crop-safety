@@ -16,18 +16,24 @@ A rule fails a test when its whole 95% interval is above 10%.
 
 ## Run it
 
-You need numpy, scipy and Ultralytics 8.4.176. Download the dataset into `data` with its own `setup.py`, then run this for seeds 0, 1 and 2:
+You need numpy and scipy, but no GPU. Download the dataset into `data` with its own `setup.py`. The boxes our detector drew in the 100 fields are in `detections.tgz`, so you don't have to train it:
+
+```
+tar xzf detections.tgz
+python score.py data/bboxes/CropAndWeed detections/seed0
+python few_labels.py data/bboxes/CropAndWeed detections/seed0
+python clues.py data/bboxes/CropAndWeed detections/seed0
+```
+
+Seeds 1 and 2 are the repeat runs. `recal_check.py` tries pooling on [ReCal](https://doi.org/10.5281/zenodo.23654669)'s detections, and also needs Pillow.
+
+To train the detector yourself, install Ultralytics 8.4.176 and run this for seeds 0, 1 and 2. Each run takes about 8 hours on an NVIDIA L40S. Then use `runs/detect/seed0_scored/labels` in place of `detections/seed0`.
 
 ```
 python prepare.py data
 yolo train cfg=train.yaml seed=0 name=seed0
 yolo predict model=runs/detect/seed0/weights/last.pt source=data/score.txt imgsz=1280 \
     conf=0.001 max_det=1000 save=False save_txt=True save_conf=True name=seed0_scored
-python score.py data/bboxes/CropAndWeed runs/detect/seed0_scored/labels
-python few_labels.py data/bboxes/CropAndWeed runs/detect/seed0_scored/labels
-python clues.py data/bboxes/CropAndWeed runs/detect/seed0_scored/labels
 ```
 
-`recal_check.py` tries pooling on [ReCal](https://doi.org/10.5281/zenodo.23654669)'s detections as well.
-
-CropAndWeed is for non-commercial use only. The paper to cite is [Steininger et al. 2023](https://doi.org/10.1109/WACV56688.2023.00372).
+CropAndWeed and our detections are for non-commercial use only. For the dataset, cite [Steininger et al. 2023](https://doi.org/10.1109/WACV56688.2023.00372).
